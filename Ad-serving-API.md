@@ -1,4 +1,4 @@
-### API для запрашивания рекламы для JS Tag или SDK, либо прямой интеграции по Native API
+### API для запрашивания рекламы
 
 #### HTTP endpoint
 
@@ -14,7 +14,7 @@ ip | false | Requester's ip | Device IP
 user_agent | false | Requester's user-agent | Device user-agent
 platform | false | No | Device platform (ios/android)
 device_type | false | phone | Device type (phone/tablet)
-ad_type | false | image | Type of advertising (native/interstitial/html/banner|video)
+ad_type | false | native | Type of advertising (native/interstitial/html/banner|video)
 format | false | No | Creative's format (ex. 120x80)
 content | false | title,icon,main | Required content separated by comma: title,desc,icon,main
 callback | false | No | Callback function for [JSONP](https://en.wikipedia.org/wiki/JSONP) request
@@ -36,7 +36,8 @@ user_key | false | No | User's ID for frequency capping and profile (replacement
       "rating": "3.44",
       "ratings_count": "9872",
       "click_url": "http://click.com",
-      "type": "native|html",
+      "type": "native|html|video",
+      "video": "VAST",
       "creatives": {
         "icon": {
           "url": "http://cdn.com/icon",
@@ -64,8 +65,25 @@ user_key | false | No | User's ID for frequency capping and profile (replacement
 
 #### User
 
-* `user.key` – уникальный идентификатор (GUID) пользователя генерируемый при каждом запросе
+* `user.key` – уникальный идентификатор `GUID` пользователя, генерируемый при каждом запросе либо пересылаемый из GET переменной `user_key`. Паттерн использования для SDK следующий: при каждом запросе рекламы мы пересылаем в `user_key` идентификатор пользователя который храним в приложении, при первом запросе его не будет, поэтому не пересылаем ничего. В ответе `adserver` всегда генерирует новый `GUID` если идентификатор не присылали и SDK соотв. сохраняет его в приложении и при последующих запросах уже пересылает.
 
 #### Ad
 
-* `ad.type` Тип ответа для рекламного объявления.
+* `ad.type` Тип ответа для рекламного объявления. В зависимости от него меняется структура объекта `Ad`. Типы ответов такие: `native`, `html`, `video`.
+
+Тип `native`
+
+* `ad.title` – заголовок объявления
+* `ad.description` – описание объявления
+* `ad.rating` – рейтинг рекламируемого приложения (если рекламируется приложение)
+* `ad.ratings_count` – количество оценок приложения (если рекламируется приложение)
+* `ad.click_url` – трекинговая ссылки для перехода по объявлению (каждый переход отображается в статистике)
+* `ad.beacons` – массив трекинговых ссылок для записи показа. По ссылке отдаёся `gif` размером `0х0`. В момент показа необходимо делать запрос по каждой из ссылок (каждый переход отобразится в статистике)
+
+Тип `html`
+
+* `ad.markup` – HTML разметка, которая должна быть отображена. Наши трекинговые пиксели уже должны быть приложены в виде `img` тэгов.
+
+Тип `video` TODO
+
+* `ad.video` – `xml` строка в виде формата [VAST](https://www.iab.com/guidelines/digital-video-ad-serving-template-vast-3-0/)
