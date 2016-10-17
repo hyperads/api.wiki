@@ -74,15 +74,15 @@ user_key | false | No | User's ID for frequency capping and profile (replacement
 
 Тип `native`
 
-* `ad.title` – заголовок объявления
-* `ad.description` – описание объявления
-* `ad.rating` – рейтинг рекламируемого приложения (если рекламируется приложение)
-* `ad.ratings_count` – количество оценок приложения (если рекламируется приложение)
-* `ad.click_url` – трекинговая ссылки для перехода по объявлению (каждый переход отображается в статистике)
-* `ad.beacons` – массив трекинговых ссылок для записи показа. По ссылке отдаёся `gif` размером `0х0`. В момент показа необходимо делать запрос по каждой из ссылок (каждый переход отобразится в статистике)
-* `ad.creatives.icon` – Ссылка на иконку (если запрашивалась)
-* `ad.creatives.main` – Ссылка на банер-картинку (если запрашивалась)
-* `ad.creatives.video` – `xml` строка в формате [VAST](https://www.iab.com/guidelines/digital-video-ad-serving-template-vast-3-0/) (если запрашивалась) 
+* `ad.title` – заголовок объявления.
+* `ad.description` – описание объявления.
+* `ad.rating` – рейтинг рекламируемого приложения (если рекламируется приложение).
+* `ad.ratings_count` – количество оценок приложения (если рекламируется приложение).
+* `ad.click_url` – трекинговая ссылки для перехода по объявлению (каждый переход отображается в статистике).
+* `ad.beacons` – массив трекинговых ссылок для записи показа. По ссылке отдаёся `gif` размером `0х0`. В момент показа необходимо делать запрос по каждой из ссылок (каждый переход отобразится в статистике).
+* `ad.creatives.icon` – Ссылка на иконку (если запрашивалась).
+* `ad.creatives.main` – Ссылка на банер-картинку (если запрашивалась).
+* `ad.creatives.video` – `xml` строка в формате [VAST](https://www.iab.com/guidelines/digital-video-ad-serving-template-vast-3-0/) (если запрашивалась) .
 
 Тип `html`
 
@@ -90,4 +90,4 @@ user_key | false | No | User's ID for frequency capping and profile (replacement
 
 Тип `video` TODO
 
-* `ad.video` – `xml` строка в виде формата [VAST](https://www.iab.com/guidelines/digital-video-ad-serving-template-vast-3-0/)
+* `ad.video` – `xml` строка в виде формата [VAST](https://www.iab.com/guidelines/digital-video-ad-serving-template-vast-3-0/).
