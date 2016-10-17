@@ -20,6 +20,7 @@ content | false | title,icon,main | Required content separated by comma: title,d
 callback | false | No | Callback function for [JSONP](https://en.wikipedia.org/wiki/JSONP) request
 ios_idfa | false| No | iOS advertising ID
 gaid | false | No | Android advertising ID
+limit | false | 1 | Count of advertisement
 user_key | false | No | User's ID for frequency capping and profile (replacement for Google's GAID and iOS IFA when disabled ad tracking in iOS 10)
 
 #### Формат ответа
