@@ -16,7 +16,7 @@ platform | false | No | Device platform (ios/android)
 device_type | false | phone | Device type (phone/tablet)
 ad_type | false | native | Type of advertising (native/interstitial/html/banner|video)
 format | false | No | Creative's format (ex. 120x80)
-content | false | title,icon,main | Required content separated by comma: title,desc,icon,main
+content | false | title,icon,main | Required content separated by comma: title,desc,icon,main,video
 callback | false | No | Callback function for [JSONP](https://en.wikipedia.org/wiki/JSONP) request
 ios_idfa | false| No | iOS advertising ID
 gaid | false | No | Android advertising ID
@@ -79,10 +79,13 @@ user_key | false | No | User's ID for frequency capping and profile (replacement
 * `ad.ratings_count` – количество оценок приложения (если рекламируется приложение)
 * `ad.click_url` – трекинговая ссылки для перехода по объявлению (каждый переход отображается в статистике)
 * `ad.beacons` – массив трекинговых ссылок для записи показа. По ссылке отдаёся `gif` размером `0х0`. В момент показа необходимо делать запрос по каждой из ссылок (каждый переход отобразится в статистике)
+* `ad.creatives.icon` – Ссылка на иконку (если запрашивалась)
+* `ad.creatives.main` – Ссылка на банер-картинку (если запрашивалась)
+* `ad.creatives.video` – `xml` строка в формате [VAST](https://www.iab.com/guidelines/digital-video-ad-serving-template-vast-3-0/) (если запрашивалась) 
 
 Тип `html`
 
-* `ad.markup` – HTML разметка, которая должна быть отображена. Наши трекинговые пиксели уже должны быть приложены в виде `img` тэгов.
+* `ad.markup` – HTML строка, которая должна быть отображена. Наши трекинговые пиксели уже должны быть приложены в виде `img` тэгов.
 
 Тип `video` TODO
 
