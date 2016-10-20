@@ -29,7 +29,7 @@ user_key | false | No | User's ID for frequency capping and profile (replacement
 {
   "status": "success",
   "user": {"key": ":id"},
-  "settings": {"close_timer": 1, "viewability": 2},
+  "settings": {"close_timer": 1, "viewability": 2, "redirect":"direct"},
   "ads": [
     {
       "title": "Ad title",
@@ -37,6 +37,7 @@ user_key | false | No | User's ID for frequency capping and profile (replacement
       "rating": "3.44",
       "ratings_count": "9872",
       "click_url": "http://click.com",
+      "cta":"Install Now!",
       "type": "native|html|video",
       "video": "VAST",
       "creatives": {
