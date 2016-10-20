@@ -43,13 +43,13 @@ user_key | false | No | User's ID for frequency capping and profile (replacement
       "creatives": {
         "icon": {
           "url": "http://cdn.com/icon",
-          "width": "60",
-          "height": "60"
+          "width": 60,
+          "height": 60
         },
         "image": {
           "url": "http://cdn.com/image",
-          "width": "1200",
-          "height": "627"
+          "width": 1200,
+          "height": 627
         },
         "video": "VAST"
       },
