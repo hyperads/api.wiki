@@ -14,7 +14,7 @@ ip | false | Requester's ip | Device IP
 user_agent | false | Requester's user-agent | Device user-agent
 platform | false | No | Device platform (ios/android)
 device_type | false | phone | Device type (phone/tablet)
-type | false | native | Type of advertisement (native/interstitial/html/banner|video)
+type | false | native | Type of advertisement (native/interstitial/html/banner/video)
 format | false | No | Creative's format (ex. 120x80)
 content | false | title,icon,main | Required content separated by comma: title,desc,icon,main
 callback | false | No | Callback function for [JSONP](https://en.wikipedia.org/wiki/JSONP) request
