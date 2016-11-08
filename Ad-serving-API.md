@@ -17,6 +17,7 @@ device_type | false | phone | Device type (phone/tablet)
 type | false | native | Type of advertisement (native/interstitial/html/banner/video)
 format | false | No | Creative's format (ex. 120x80)
 content | false | title,icon,main | Required native content separated by comma: title,desc,icon,main
+vast_tag | false | No | Values: true, 1. Return VAST Tag link instead of VAST XML in response
 callback | false | No | Callback function for [JSONP](https://en.wikipedia.org/wiki/JSONP) request
 ios_idfa | false| No | iOS advertising ID
 gaid | false | No | Android advertising ID
@@ -39,7 +40,8 @@ user_key | false | No | User's ID for frequency capping and profile (replacement
       "click_url": "http://click.com",
       "cta":"Install Now!",
       "type": "native|html|video",
-      "video": "VAST",
+      "vast": "VAST",
+      "vast_tag": "Link to VAST Tag",
       "creatives": {
         "icon": {
           "url": "http://cdn.com/icon",
@@ -51,7 +53,8 @@ user_key | false | No | User's ID for frequency capping and profile (replacement
           "width": 1200,
           "height": 627
         },
-        "video": "VAST"
+        "vast": "VAST XML",
+        "vast_tag": "Link to VAST Tag"
       },
       "beacons": ["http://pixel.com"]
     }
@@ -92,7 +95,8 @@ user_key | false | No | User's ID for frequency capping and profile (replacement
 * `ad.beacons` – массив трекинговых ссылок для записи показа. По ссылке отдаёся `gif` размером `0х0`. В момент показа необходимо делать запрос по каждой из ссылок (каждый переход отобразится в статистике).
 * `ad.creatives.icon` – Ссылка на иконку (если запрашивалась).
 * `ad.creatives.main` – Ссылка на банер-картинку (если запрашивалась).
-* `ad.creatives.video` – `xml` строка в формате [VAST](https://www.iab.com/guidelines/digital-video-ad-serving-template-vast-3-0/) (если запрашивалась) .
+* `ad.creatives.vast` – `xml` строка в формате [VAST](https://www.iab.com/guidelines/digital-video-ad-serving-template-vast-3-0/) (если запрашивалась) .
+* `ad.creatives.vast_tag` – ссылка на VAST TAG.
 
 Тип `html`
 
@@ -100,4 +104,5 @@ user_key | false | No | User's ID for frequency capping and profile (replacement
 
 Тип `video` TODO
 
-* `ad.video` – `xml` строка в виде формата [VAST](https://www.iab.com/guidelines/digital-video-ad-serving-template-vast-3-0/).
+* `ad.vast` – `xml` строка в виде формата [VAST](https://www.iab.com/guidelines/digital-video-ad-serving-template-vast-3-0/).
+* `ad.vast_tag` – ссылка на VAST TAG.
