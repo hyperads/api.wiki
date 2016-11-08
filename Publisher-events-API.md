@@ -18,3 +18,4 @@ ios_idfa | false| No | iOS advertising ID
 gaid | false | No | Android advertising ID
 event_name | false | No | Name of event: Purchase, Login etc
 sale | false | No | Amount of purchase in USD. Ex. 0.5
+created_at | false | No | Date of event
