@@ -105,4 +105,4 @@ user_key | false | No | User's ID for frequency capping and profile (replacement
 Тип `video` TODO
 
 * `ad.vast` – `xml` строка в виде формата [VAST](https://www.iab.com/guidelines/digital-video-ad-serving-template-vast-3-0/).
-* `ad.vast_tag` – ссылка на VAST TAG если передана опция vast_tag
+* `ad.vast_tag` – ссылка на VAST TAG если передана опция vast_tag.
