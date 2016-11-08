@@ -13,7 +13,7 @@ Parameter | Required | Default | Description
 ip | false | Requester's ip | Device IP
 user_agent | false | Requester's user-agent | Device user-agent
 sdk_version | Yes | No | Version of used SDK
-audience_group_key | Yes | No | Token for identifying audience group
+ag_key | Yes | No | Token for identifying audience group
 ios_idfa | false| No | iOS advertising ID
 gaid | false | No | Android advertising ID
 event_name | false | No | Name of event: Purchase, Login etc
