@@ -96,7 +96,7 @@ user_key | false | No | User's ID for frequency capping and profile (replacement
 * `ad.creatives.icon` – Ссылка на иконку (если запрашивалась).
 * `ad.creatives.main` – Ссылка на банер-картинку (если запрашивалась).
 * `ad.creatives.vast` – `xml` строка в формате [VAST](https://www.iab.com/guidelines/digital-video-ad-serving-template-vast-3-0/) (если запрашивалась) .
-* `ad.creatives.vast_tag` – ссылка на VAST TAG.
+* `ad.creatives.vast_tag` – ссылка на VAST TAG если передана опция vast_tag.
 
 Тип `html`
 
@@ -105,4 +105,4 @@ user_key | false | No | User's ID for frequency capping and profile (replacement
 Тип `video` TODO
 
 * `ad.vast` – `xml` строка в виде формата [VAST](https://www.iab.com/guidelines/digital-video-ad-serving-template-vast-3-0/).
-* `ad.vast_tag` – ссылка на VAST TAG.
+* `ad.vast_tag` – ссылка на VAST TAG если передана опция vast_tag
