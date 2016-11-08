@@ -14,7 +14,7 @@ ip | false | Requester's ip | Device IP
 user_agent | false | Requester's user-agent | Device user-agent
 platform | false | No | Device platform (ios/android)
 device_type | false | phone | Device type (phone/tablet)
-type | false | native | Type of advertisement: native/interstitial/html/banner/video/native_video/rewarded_video. Separated by "\|"
+type | false | native | Type of advertisement: native/interstitial/html/banner/video/native_video/rewarded_video. Multiple values separated by "\|"
 format | false | No | Creative's format (ex. 120x80)
 content | false | title,icon,main | Required native content separated by comma: title,desc,icon,main
 vast_tag | false | No | Values: true, 1. Return VAST Tag link instead of VAST XML in response
