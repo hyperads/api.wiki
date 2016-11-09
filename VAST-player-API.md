@@ -14,3 +14,6 @@ ip | false | Requester's ip | Device IP
 user_agent | false | Requester's user-agent | Device user-agent
 gaid | false | No | Google identifier for Advertiser
 ios_idfa | false | No | iOS identifier for Advertiser
+euid | For Mopub | No | Mopub identifier
+
+Пример для MoPub – http://ad.dispply.com/v2/vast/wp8Jb87v?v=3.0&ip=%%IPADDRESS%%&user_agent=%%USERAGENT%%&eudid=%eudid!
