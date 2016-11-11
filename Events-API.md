@@ -1,4 +1,4 @@
-### API для отсылки событий от паблишера/рекламодателя
+## API для отсылки событий от паблишера/рекламодателя
 
 #### HTTP endpoint
 
@@ -20,3 +20,5 @@ user_key | false | No | Custom user identifier
 event_name | false | No | Name of event: Purchase, Login etc
 sale | false | No | Amount of purchase in USD. Ex. 0.5
 created_at | false | No | Date of event
+
+## High-level архитектура для events-pipeline
