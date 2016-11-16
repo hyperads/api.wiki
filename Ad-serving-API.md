@@ -90,6 +90,7 @@ user_key | false | No | User's ID for frequency capping and profile (replacement
 
 * `ad.title` – заголовок объявления.
 * `ad.description` – описание объявления.
+* `ad.cta` – Текст кнопки (CTA – Call to Action).
 * `ad.rating` – рейтинг рекламируемого приложения (если рекламируется приложение).
 * `ad.ratings_count` – количество оценок приложения (если рекламируется приложение).
 * `ad.click_url` – трекинговая ссылки для перехода по объявлению (каждый переход отображается в статистике).
