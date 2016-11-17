@@ -42,6 +42,7 @@ user_key | false | No | User's ID for frequency capping and profile (replacement
       "type": "native|html|video",
       "vast": "VAST",
       "vast_tag": "Link to VAST Tag",
+      "markup": "HTML content",
       "creatives": {
         "icon": {
           "url": "http://cdn.com/icon",
@@ -53,7 +54,6 @@ user_key | false | No | User's ID for frequency capping and profile (replacement
           "width": 1200,
           "height": 627
         },
-        "markup": "HTML content",
         "vast": "VAST XML",
         "vast_tag": "Link to VAST Tag"
       },
