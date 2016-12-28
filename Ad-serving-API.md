@@ -17,7 +17,6 @@ device_type | false | phone | Device type (phone/tablet)
 type | false | native | Type of advertisement: native/interstitial/html/banner/video/native_video/rewarded_video. Multiple values separated by "\|"
 format | false | No | Creative's format (ex. 120x80)
 content | false | title,icon,main | Required native content separated by comma: title,desc,icon,main
-vast_tag | false | No | Values: true, 1. Return VAST Tag link instead of VAST XML in response
 callback | false | No | Callback function for [JSONP](https://en.wikipedia.org/wiki/JSONP) request
 ios_idfa | false| No | iOS advertising ID
 gaid | false | No | Android advertising ID
@@ -41,7 +40,6 @@ user_key | false | No | User's ID for frequency capping and profile (replacement
       "cta":"Install Now!",
       "type": "native|html|video",
       "vast": "VAST",
-      "vast_tag": "Link to VAST Tag",
       "markup": "HTML content",
       "creatives": {
         "icon": {
