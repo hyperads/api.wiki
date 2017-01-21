@@ -2,7 +2,7 @@
 
 #### HTTP endpoint
 
-`GET http://ad.dispply.com/v2/vast/:placement_id`
+`GET http://ads.hyperadx.com/v2/vast/:placement_id`
 
 #### Параметры запроса (GET)
 
@@ -16,4 +16,4 @@ gaid | false | No | Google identifier for Advertiser
 ios_idfa | false | No | iOS identifier for Advertiser
 euid | For Mopub | No | Mopub identifier
 
-Пример для MoPub – http://ad.dispply.com/v2/vast/wp8Jb87v?v=3.0&ip=%%IPADDRESS%%&user_agent=%%USERAGENT%%&eudid=%eudid!
+Пример для MoPub – http://ads.hyperadx.com/v2/vast/wp8Jb87v?v=3.0&ip=%%IPADDRESS%%&user_agent=%%USERAGENT%%&eudid=%eudid!
