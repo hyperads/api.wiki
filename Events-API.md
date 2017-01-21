@@ -2,7 +2,7 @@
 
 #### HTTP endpoint
 
-`GET http://ad.dispply.com/v2/events`
+`GET http://ads.hyperadx.com/v2/events`
 
 #### Параметры запроса (GET)
 
